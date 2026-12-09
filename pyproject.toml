@@ -1,0 +1,24 @@
+[project]
+name = "langchain-deepen-understanding"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Kyle", email = "sjack421@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=2.18.0",
+    "langchain>=1.5.2",
+    "langchain-anthropic>=1.9.0",
+    "langgraph>=1.2.25",
+    "langsmith>=0.16.9",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+langchain-deepen-understanding = "langchain_deepen_understanding:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
