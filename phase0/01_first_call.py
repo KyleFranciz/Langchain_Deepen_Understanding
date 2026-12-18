@@ -58,7 +58,7 @@ def get_current_time():
 
 
 # async function to test chatbot loop
-async def test_async(model=MODEL):
+async def test_async_loop(model=MODEL):
     keep_goin = True
     message_history = []  # keep the chat history in a global history
     # NOTE: If there was a database we would pull in the chat history instead and add to the db
@@ -126,7 +126,7 @@ async def test_async(model=MODEL):
     print("It was nice chatting with you, until next time :=)")
 
 
-asyncio.run(test_async())
+asyncio.run(test_async_loop())
 
 
 # async_test(client, messages)
